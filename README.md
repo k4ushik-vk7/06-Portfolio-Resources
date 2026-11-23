@@ -49,7 +49,7 @@ My portfolio includes three major end-to-end analytics projects:
 | Project | Domain | Technologies |
 |---|---|---|
 | 🚘 ARVELL | Automobile Analytics | Excel, SQL, Power BI |
-| 🛒 NOVAMART | E-Commerce Analytics | Excel, SQL, Python, MySQL, Power BI |
+| 🛒 NOVAMART | E-Commerce Analytics | Excel, Python, MySQL, Power BI |
 | 🚚 LOGISTIQ | Supply Chain Analytics | Python, Data Analysis, Machine Learning |
 
 ## 📁 Repository Structure
